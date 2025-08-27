@@ -4,10 +4,10 @@ import connectDB from "../config/db.js";
 import path from "path";
 
 
-dotenv.config({ path: path.resolve("../.env") });
+dotenv.config({ path: path.resolve(".env") });
 
 
-const PORT = process.env.PORT; 
+const PORT = process.env.PORT;
 console.log(PORT);
 
 
